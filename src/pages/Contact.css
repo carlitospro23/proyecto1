@@ -1,0 +1,50 @@
+.contact-page { max-width: 550px; margin: 0 auto; }
+.contact-page h2 { font-size: 2rem; margin-bottom: 0.5rem; }
+.contact-sub { color: #94a3b8; margin-bottom: 2rem; }
+
+.contact-form { display: flex; flex-direction: column; gap: 1.2rem; }
+
+.form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+
+.form-group label { font-size: 0.9rem; color: #94a3b8; }
+
+.form-group input,
+.form-group textarea {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  color: #e2e8f0;
+  font-size: 1rem;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #38bdf8;
+}
+
+.submit-btn {
+  background: #38bdf8;
+  color: #0f172a;
+  border: none;
+  padding: 0.9rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+
+.submit-btn:hover { background: #7dd3fc; }
+
+.success-msg {
+  background: #1e293b;
+  border: 1px solid #22c55e;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  color: #22c55e;
+  font-size: 1.1rem;
+}
